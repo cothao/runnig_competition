@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 222 47% 6%;
+    --foreground: 210 38% 95%;
+
+    --card: 224 30% 9%;
+    --card-foreground: 210 38% 95%;
+
+    --popover: 224 30% 9%;
+    --popover-foreground: 210 38% 95%;
+
+    --primary: 265 89% 78%;
+    --primary-foreground: 222 47% 6%;
+
+    --secondary: 222 47% 15%;
+    --secondary-foreground: 210 38% 95%;
+
+    --muted: 222 47% 15%;
+    --muted-foreground: 215 25% 55%;
+
+    --accent: 265 89% 78%;
+    --accent-foreground: 222 47% 6%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 38% 95%;
+
+    --border: 222 47% 15%;
+    --input: 222 47% 15%;
+    --ring: 265 89% 78%;
+
+    --radius: 0.75rem;
+
+    --team-red: 0 84% 60%;
+    --team-red-foreground: 0 0% 100%;
+    --team-red-light: 0 84% 92%;
+
+    --team-blue: 221 83% 53%;
+    --team-blue-foreground: 0 0% 100%;
+    --team-blue-light: 221 83% 92%;
+
+    --electric: 265 89% 78%;
+    --electric-foreground: 222 47% 6%;
+
+    --sidebar-background: 224 30% 9%;
+    --sidebar-foreground: 210 38% 95%;
+    --sidebar-primary: 265 89% 78%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 47% 15%;
+    --sidebar-accent-foreground: 210 38% 95%;
+    --sidebar-border: 222 47% 15%;
+    --sidebar-ring: 265 89% 78%;
+  }
+
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 6%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 6%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 6%;
+
+    --primary: 265 89% 78%;
+    --primary-foreground: 222 47% 6%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 265 89% 78%;
+    --accent-foreground: 222 47% 6%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 265 89% 78%;
+
+    --team-red: 0 84% 60%;
+    --team-red-foreground: 0 0% 100%;
+    --team-red-light: 0 84% 96%;
+
+    --team-blue: 221 83% 53%;
+    --team-blue-foreground: 0 0% 100%;
+    --team-blue-light: 221 83% 96%;
+
+    --electric: 265 89% 78%;
+    --electric-foreground: 222 47% 6%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5% 26%;
+    --sidebar-primary: 265 89% 78%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 240 5% 96%;
+    --sidebar-accent-foreground: 240 6% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 265 89% 78%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
